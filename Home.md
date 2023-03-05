@@ -2,6 +2,11 @@
 
 A Configurable and Context Driven Project 1999 Log Parser with NCurses Interface for Linux
 
+![img](https://i.imgur.com/TtUwq12.png)
+
+> Best used with the [Linux EQ Launch Manager](https://gist.github.com/mgeitz/aa295061c51b26d53dd818d0ebb3e37a) to maintain reasonable log file size
+
+
 ## Install
 
 Install from pypi
@@ -9,13 +14,22 @@ Install from pypi
 $ pip3 install eqalert
 ```
 
-_or_ install manually from github
+_or_ install manually to your host machine
 ```sh
 $ git clone git@github.com:mgeitz/eqalert.git
 $ cd eqalert
-$ python3 setup.py install --user
+$ python3 -m pip install -e .
 ```
 
+_or_ install and run through docker
+```sh
+$ git clone git@github.com:mgeitz/eqalert.git
+$ cd eqalert
+$ docker compose build
+$ docker compose run eqalert
+```
+
+> Note: If running through docker after installing and running on your host, update or regenerate `~/.eqa/config/settings.json` to reflect local container paths in `/home/eqalert`
 
 ## Getting Started
 
