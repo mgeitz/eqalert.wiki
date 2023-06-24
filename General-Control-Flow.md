@@ -1,4 +1,4 @@
-**This page is no longer accurate and only left because.. I'm not sure..**
+**This page is no longer accurate and only left because.. I'm not sure.. Historical reference**
 
 Generalized and mostly accurate illistration of control flow:
 
